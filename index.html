@@ -5,15 +5,62 @@
 </style></head><body><div class="wrap"><div class="top">📚 BIBLIOTECA DE DON PATATÓN · EDICIÓN DIGITAL</div><div class="book"><aside class="side"><div class="logo">🥔📖</div><h3>LAS AVENTURAS DE DON PATATÓN</h3><div class="nav" id="nav"></div><button class="add" id="add">＋ Añadir capítulo</button><input id="file" type="file" accept=".txt,.md,.html" hidden><p class="note">Los capítulos que añadas aquí se guardan en este navegador. Para que todos los lectores vean uno nuevo, hay que publicarlo en GitHub.</p></aside><main class="main"><div class="toolbar"><span id="label">PORTADA</span><span><button id="smaller">A−</button><button id="bigger">A+</button><button onclick="print()">🖨️ Imprimir</button></span></div><div class="reading" id="reading"></div><div class="pages"><button id="prev">← Anterior</button><span id="count">Portada</span><button id="next">Siguiente →</button></div></main></div></div>
 <script>
 const chapters=[
-{title:"Parte 1 · La patata y la paloma",emoji:"🥔",html:`
-<h2><span>PARTE 1</span>🥔 LA PATATA QUE QUERÍA SER PRESIDENTA Y LA PALOMA QUE DEBÍA 47 MILLONES DE EUROS</h2>
-<p><em>Una historia de comedia, acción, traiciones y decisiones cuestionables.</em></p>
+{title:"Parte 1 · La patata y la paloma",emoji:"🥔",html:`<h2><span>PARTE 1</span>🥔 LA PATATA QUE QUERÍA SER PRESIDENTA Y LA PALOMA QUE DEBÍA 47 MILLONES DE EUROS</h2>
+<p><b>Género:</b> Comedia, acción, traiciones y decisiones cuestionables.</p>
 <h2><span>CAPÍTULO 1</span>EL NACIMIENTO DE UNA LEYENDA</h2>
-<p>En una pequeña bolsa de patatas del supermercado Mercadona vivía una patata llamada <b>Don Patatón III</b>. No era una patata normal: tenía bigote, gafas de sol y un sueño enorme: convertirse en presidente del mundo.</p>
-<p>Un día, en la sección de verduras, apareció una paloma llamada <b>Gregoria</b>.</p><p class="dialogue">—Oye, patata.</p><p class="dialogue shout">—¿QUÉ QUIERES, ANIMAL CON ALAS?</p><p class="dialogue">—¿Tienes 20 céntimos? Para comprarme un Lamborghini.</p><p>Don Patatón se quedó en silencio.</p><p class="dialogue shout">—TÚ NO ESTÁS BIEN.</p><p class="emoji">🥔 🤨 🕊️ 🚗</p>
-<h2><span>CAPÍTULO 2</span>💰 EL ROBO DEL SIGLO</h2><p>Gregoria confesó que había robado el Banco Central de España y se había llevado 47 millones de euros... en monedas de chocolate.</p><p class="dialogue shout">—¿POR QUÉ MONEDAS DE CHOCOLATE? —gritó Don Patatón.</p><p class="dialogue">—Porque las de verdad pesan mucho, imbécil.</p><p>De repente sonó la alarma: 🚨 WIIIIIIIIIIIIII 🚨. ¡La policía! Gregoria agarró a Don Patatón y salió volando con él debajo del ala.</p><p class="dialogue shout">—¡NO TENGO PERMISO DE VUELO!</p><p class="dialogue">—¡PUES APRENDE!</p>
-<h2><span>CAPÍTULO 3</span>🧪 LA TRAICIÓN</h2><p>Tras escapar llegaron a una isla misteriosa. Allí encontraron una máquina capaz de convertir cualquier alimento en un ser humano. Don Patatón se emocionó: por fin podría ser presidente.</p><p>Pero Gregoria pulsó el botón equivocado. La máquina tembló y convirtió a Don Patatón en una patata gigante de 800 metros.</p><p class="dialogue">—Gregoria...</p><p class="dialogue">—¿Sí?</p><p class="dialogue shout">—TE VOY A DENUNCIAR.</p>
-<h2><span>CAPÍTULO 4</span>👑 EL FINAL MÁS INESPERADO</h2><p>Don Patatón terminó convertido en presidente mundial y nombró a Gregoria ministra de transporte aéreo. Su primera ley fue:</p><div class="alert"><b>🕊️ TODAS LAS PALOMAS TIENEN DERECHO A UN LAMBORGHINI. 🚗</b></div><p>Pero entonces apareció un tomate misterioso en el cielo.</p><p class="dialogue">—Patata... nuestra guerra comienza ahora.</p><p>Don Patatón se quitó las gafas. Era su hermano, el que había sido expulsado de la ensalada.</p><p class="dialogue shout">—MI HERMANO. EL QUE FUE EXPULSADO DE LA ENSALADA.</p><p class="end">🥔 FIN DE LA PARTE 1 🥔</p><p class="next">Continuará...</p>`},
+<p>En una pequeña bolsa de patatas del supermercado Mercadona vivía una patata llamada <b>Don Patatón III</b>.</p>
+<p>No era una patata normal.</p>
+<p>Tenía bigote, gafas de sol y un sueño: convertirse en presidente del mundo.</p>
+<p>Un día, mientras estaba tranquilamente en la sección de verduras, apareció una paloma llamada <b>Gregoria</b>.</p>
+<p class="dialogue">—Oye, patata.</p>
+<p class="dialogue shout">—¿QUÉ QUIERES, ANIMAL CON ALAS?</p>
+<p class="dialogue">—¿Tienes 20 céntimos?</p>
+<p class="dialogue shout">—¿PARA QUÉ?</p>
+<p class="dialogue">—Para comprarme un Lamborghini.</p>
+<p>Don Patatón se quedó en silencio.</p>
+<p class="dialogue shout">—TÚ NO ESTÁS BIEN.</p>
+<h2><span>CAPÍTULO 2</span>EL ROBO DEL SIGLO</h2>
+<p>Gregoria reveló que había robado un banco.</p>
+<p>Pero no un banco cualquiera.</p>
+<p>Había robado el Banco Central de España y se había llevado 47 millones de euros en monedas de chocolate.</p>
+<p class="dialogue shout">—¿POR QUÉ MONEDAS DE CHOCOLATE? —gritó Don Patatón.</p>
+<p class="dialogue">—Porque las de verdad pesan mucho, imbécil.</p>
+<p>De repente, se escuchó una alarma.</p>
+<p class="sfx">WIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII</p>
+<p>¡LA POLICÍA!</p>
+<p>Gregoria agarró a Don Patatón y salió volando con él debajo del ala.</p>
+<p class="dialogue shout">—¡NO TENGO PERMISO DE VUELO!</p>
+<p class="dialogue">—¡PUES APRENDE!</p>
+<h2><span>CAPÍTULO 3</span>LA TRAICIÓN</h2>
+<p>Tras escapar, llegaron a una isla misteriosa.</p>
+<p>Allí encontraron una máquina que podía convertir cualquier alimento en un ser humano.</p>
+<p>Don Patatón se emocionó.</p>
+<p class="dialogue shout">—¡POR FIN! ¡VOY A SER PRESIDENTE!</p>
+<p>Pero Gregoria pulsó el botón equivocado.</p>
+<p>La máquina comenzó a temblar.</p>
+<p class="sfx">BZZZZZZZZZZZZZZZZZZZZZZ</p>
+<p>Y convirtió a Don Patatón en...</p>
+<div class="alert"><b>UNA PATATA GIGANTE DE 800 METROS.</b></div>
+<p class="dialogue">—Gregoria...</p>
+<p class="dialogue">—¿Sí?</p>
+<p class="dialogue shout">—TE VOY A DENUNCIAR.</p>
+<h2><span>CAPÍTULO 4</span>EL FINAL MÁS INESPERADO</h2>
+<p>Don Patatón se convirtió en el nuevo presidente mundial.</p>
+<p>Gregoria fue nombrada ministra de transporte aéreo.</p>
+<p>Su primera ley fue:</p>
+<div class="alert"><b>TODAS LAS PALOMAS TIENEN DERECHO A UN LAMBORGHINI.</b></div>
+<p>Pero entonces apareció una figura misteriosa en el cielo.</p>
+<p>Era...</p>
+<p class="emoji">🍅</p>
+<p><b>EL TOMATE.</b></p>
+<p class="dialogue">—Patata... nuestra guerra comienza ahora.</p>
+<p>Don Patatón se quitó las gafas.</p>
+<p class="dialogue">—No puede ser...</p>
+<p>Gregoria empezó a temblar.</p>
+<p class="dialogue">—¿Quién es ese?</p>
+<p>Don Patatón respondió:</p>
+<p class="dialogue shout">—Mi hermano. El que fue expulsado de la ensalada.</p>
+<p class="end">CONTINUARÁ... 🍅💀</p>`},
 {title:"Parte 2 · El hermano de la ensalada",emoji:"🍅",html:`
 <h2><span>PARTE 2</span>🍅 LA PATATA 2: EL HERMANO DE LA ENSALADA</h2><p>La figura misteriosa se acercó. Era <b>Tomatón IV</b>, el hermano de Don Patatón III, desaparecido durante 17 años.</p>
 <h2><span>CAPÍTULO 1</span>🍅 EL REGRESO DEL TOMATE</h2><p>Tomatón contó que lo expulsaron de la ensalada por poner kétchup en ella. Los demás ingredientes lo consideraron una atrocidad culinaria y lo encerraron en una lata de tomate triturado. Desde entonces juró vengarse.</p><p class="dialogue">—¡Me abandonasteis!</p><p class="dialogue">—¡Yo ni sabía que estabas en una lata! —respondió Don Patatón.</p><p>Gregoria interrumpió: «¿Podemos discutir esto después? Me está entrando hambre».</p>
